@@ -7,7 +7,9 @@ import { useTocSectionScroll } from "@hooks/useTocSectionScroll";
 import type { HeadingLevel } from "@models/MarkdownHeading";
 import { adapt } from "@styles/Adaptive";
 import { BLOG_RAIL_WIDTH } from "@styles/blogLayout";
-import { primary } from "@styles/Colours";
+import { Colour } from "@styles/Colours";
+
+const tocHighlight = Colour({ h: "theme", s: "faded" });
 
 export type TocLevel = HeadingLevel;
 
@@ -99,12 +101,12 @@ const TocRow = styled.li<{ $active: boolean; $level: TocLevel }>`
   padding-left: ${(p) => `${p.$level * 12}px`};
 
   border-left: 2px solid
-    ${(p) => (p.$active ? primary : "transparent")};
+    ${(p) => (p.$active ? tocHighlight : "transparent")};
 `;
 
 const TocLink = styled(Link)<{ $active: boolean; $level: TocLevel }>`
   display: inline-block;
-  color: ${(p) => (p.$active ? primary : "inherit")};
+  color: ${(p) => (p.$active ? tocHighlight : "inherit")};
   text-decoration: none;
   font-size: 11pt;
   font-weight: ${(p) =>

@@ -52,7 +52,7 @@ const FooterContainer = styled.div`
 
 const FooterLastUpdated = styled.p`
   margin: 0;
-  color: ${Colour({ h: "blue", s: "faded", v: "lighter" })};
+  color: ${Colour({ h: "theme", s: "faded", v: "lighter" })};
 `;
 
 const FooterLinks = styled.div`
@@ -65,7 +65,7 @@ const FooterLinks = styled.div`
 export const Footer = (props: SectionProps) => (
   <Section {...props}>
     <FooterContainer>
-      <FooterLastUpdated>Last updated April 22, 2026.</FooterLastUpdated>
+      <FooterLastUpdated>Last updated December 8, 2026.</FooterLastUpdated>
       <FooterLinks>
         <FooterLink href={"/blog"} icon={FontAwesome.BLOG}>
           Blog

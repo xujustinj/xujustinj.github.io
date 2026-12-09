@@ -63,8 +63,8 @@ const Shell = styled.nav<{ $slot: "above-title" | "under-body" }>`
   mobile: `font-size: 11pt;`,
   desktop: `font-size: 12pt;`,
 })}
-  background: ${Colour({ h: "blue", s: "faded", v: "lightest" })};
-  border: 2px solid ${Colour({ h: "blue", s: "faded", v: "lighter" })};
+  background: ${Colour({ h: "theme", s: "faded", v: "lightest" })};
+  border: 2px solid ${Colour({ h: "theme", s: "faded", v: "lighter" })};
   border-radius: 9999px;
   margin-top: ${({ $slot }) => $slot === "under-body" ? "2rem" : "0"};
   margin-bottom: ${({ $slot }) => $slot === "above-title" ? "2rem" : "0"};

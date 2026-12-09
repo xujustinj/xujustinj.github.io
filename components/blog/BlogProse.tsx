@@ -78,7 +78,7 @@ export const Prose = styled.div`
     }
 
     th {
-      background: ${Colour({ h: "blue", s: "faded", v: "lightest" })};
+      background: ${Colour({ h: "theme", s: "faded", v: "lightest" })};
     }
 
     figure {
@@ -248,7 +248,7 @@ export const Prose = styled.div`
     padding: 12px 16px;
     overflow: auto;
     border-radius: 12px;
-    background: ${Colour({ h: "blue", s: "faded", v: "lightest" })};
+    background: ${Colour({ h: "theme", s: "faded", v: "lightest" })};
   }
 
   pre code {

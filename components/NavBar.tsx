@@ -17,7 +17,7 @@ const NavBarContainer = styled.div`
   padding-right: 16px;
 
   /* Appearance */
-  background-color: ${Colour({ h: "blue", s: "muted", v: "dark" })};
+  background-color: ${Colour({ h: "theme", s: "faded", v: "dark" })};
   color: white;
 `;
 

@@ -22,7 +22,7 @@ export const Items: ReadonlyArray<Item> = [
     title: "AceTeam",
     subtitle: "Senior Software Engineer",
     description:
-      "Current job: building workflows for AI agents, state of the art information extraction, and more.",
+      "Workflows for AI agents, state-of-the-art information extraction, and more.",
     tags: [Tags.AI, Tags.PYTHON, Tags.TS, Tags.REACT, Tags.NEXT],
     icon: Icons.ACETEAM,
     links: [

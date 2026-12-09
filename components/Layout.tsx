@@ -109,7 +109,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <NavBar title={title} titleHref={titleHref} />
       <MainContainer>{children}</MainContainer>
       <Footer
-        $background={Colour({ h: "blue", s: "faded", v: "darker" })}
+        $background={Colour({ h: "theme", s: "faded", v: "darker" })}
         $foreground="white"
       />
     </LayoutContainer>

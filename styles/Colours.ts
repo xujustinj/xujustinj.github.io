@@ -5,6 +5,7 @@ const Hues = {
   green: 120,
   blue: 210,
   purple: 270,
+  theme: 90,
 };
 export type Hue = keyof typeof Hues;
 
@@ -45,6 +46,6 @@ export const Colour = ({ h, s, v }: ColourProps) => {
   return `hsl(${hue}, ${sat}%, ${val}%)`;
 };
 
-export const primary = Colour({ h: "blue" });
-export const bgLight = Colour({ h: "blue", s: "faded", v: "offwhite" });
-export const bgDark = Colour({ h: "blue", s: "faded", v: "darkest" });
+export const primary = Colour({ h: "theme", s: "muted" });
+export const bgLight = Colour({ h: "theme", s: "faded", v: "offwhite" });
+export const bgDark = Colour({ h: "theme", s: "faded", v: "darkest" });

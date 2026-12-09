@@ -94,16 +94,11 @@ export default function HomePage() {
           <IntroContent>
             <NameText>Justin Xu</NameText>
             <EmojiBulletItem $bullet={"💼"}>
-              Senior Software Engineer @<Link href={"https://aceteam.ai/"}>AceTeam</Link>
+              Member of Technical Staff (Extract) @
+              <Link href={"https://www.llamaindex.ai/"}>LlamaIndex</Link>
             </EmojiBulletItem>
             <EmojiBulletItem $bullet={"🎓"}>
-              MMath Computer Science student @UWaterloo
-            </EmojiBulletItem>
-            <EmojiBulletItem $bullet={"🔎"}>
-              researching knowledge graphs with{" "}
-              <Link href={"https://cs.uwaterloo.ca/~ppoupart/"}>
-                Prof. Pascal Poupart
-              </Link>
+              MMath Computer Science @UWaterloo
             </EmojiBulletItem>
             <EmojiBulletItem $bullet={"💻"}>
               <Link href="/blog">
